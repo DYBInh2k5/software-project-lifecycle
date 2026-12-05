@@ -1,0 +1,83 @@
+# Software Project Lifecycle – Toàn bộ quy trình & vai trò
+
+Tài liệu này mô tả **toàn bộ quy trình** một công ty phần mềm thực hiện khi nhận một dự án, kèm theo **chi tiết từng vai trò** phải làm gì trong từng giai đoạn.
+
+---
+
+## Mục lục
+
+### 📁 Phases – Các giai đoạn dự án
+| File | Nội dung |
+|------|----------|
+| [01-sales.md](phases/01-sales.md) | Tiếp cận khách hàng & Sales |
+| [02-requirement-gathering.md](phases/02-requirement-gathering.md) | Khảo sát & thu thập yêu cầu |
+| [03-business-analysis.md](phases/03-business-analysis.md) | Phân tích nghiệp vụ & phạm vi |
+| [04-planning.md](phases/04-planning.md) | Lập kế hoạch dự án |
+| [05-contract.md](phases/05-contract.md) | Ký hợp đồng |
+| [06-system-design.md](phases/06-system-design.md) | Thiết kế hệ thống |
+| [07-development.md](phases/07-development.md) | Phát triển phần mềm |
+| [08-testing.md](phases/08-testing.md) | Kiểm thử phần mềm |
+| [09-uat.md](phases/09-uat.md) | Nghiệm thu khách hàng (UAT) |
+| [10-deployment.md](phases/10-deployment.md) | Triển khai hệ thống |
+| [11-handover-training.md](phases/11-handover-training.md) | Bàn giao & đào tạo |
+| [12-maintenance.md](phases/12-maintenance.md) | Bảo trì & hỗ trợ |
+
+### 👤 Roles – Chi tiết từng vai trò
+| File | Vai trò |
+|------|---------|
+| [PM.md](roles/PM.md) | Project Manager |
+| [BA.md](roles/BA.md) | Business Analyst |
+| [SA.md](roles/SA.md) | Solution Architect / Tech Lead |
+| [Backend-Dev.md](roles/Backend-Dev.md) | Backend Developer |
+| [Frontend-Dev.md](roles/Frontend-Dev.md) | Frontend Developer |
+| [Mobile-Dev.md](roles/Mobile-Dev.md) | Mobile Developer |
+| [UI-UX-Designer.md](roles/UI-UX-Designer.md) | UI/UX Designer |
+| [QA-QC.md](roles/QA-QC.md) | QA / QC Engineer |
+| [DevOps.md](roles/DevOps.md) | DevOps Engineer |
+| [Sales.md](roles/Sales.md) | Sales / Account Manager |
+| [Support.md](roles/Support.md) | Support / Maintenance Engineer |
+
+### 📄 Templates – Mẫu tài liệu
+| File | Mẫu |
+|------|-----|
+| [BRD-template.md](templates/BRD-template.md) | Business Requirements Document |
+| [SRS-template.md](templates/SRS-template.md) | Software Requirements Specification |
+| [test-case-template.md](templates/test-case-template.md) | Test Case |
+| [bug-report-template.md](templates/bug-report-template.md) | Bug Report |
+| [change-request-template.md](templates/change-request-template.md) | Change Request |
+| [uat-signoff-template.md](templates/uat-signoff-template.md) | UAT Sign-off |
+| [handover-template.md](templates/handover-template.md) | Handover Document |
+
+---
+
+## Tổng quan vòng đời dự án
+
+```
+Sales → Requirement Gathering → Business Analysis → Planning → Contract
+  → System Design → Development → Testing → UAT → Deployment
+  → Handover & Training → Maintenance & Support
+```
+
+## Các vai trò chính
+
+```
+Ban Giám Đốc
+  └── Sales / Account Manager
+  └── Project Manager (PM)
+        ├── Business Analyst (BA)
+        ├── Solution Architect / Tech Lead
+        │     ├── Backend Developer
+        │     ├── Frontend Developer
+        │     └── Mobile Developer
+        ├── UI/UX Designer
+        ├── QA / QC Engineer
+        ├── DevOps Engineer
+        └── Support Engineer
+```
+
+---
+
+> **Cách dùng tài liệu này:**
+> - Muốn hiểu **một giai đoạn** cụ thể → đọc file trong `/phases/`
+> - Muốn hiểu **một vai trò** làm gì xuyên suốt dự án → đọc file trong `/roles/`
+> - Cần **mẫu tài liệu** để điền vào → dùng file trong `/templates/`
