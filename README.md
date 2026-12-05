@@ -48,6 +48,19 @@ Tài liệu này mô tả **toàn bộ quy trình** một công ty phần mềm 
 | [uat-signoff-template.md](templates/uat-signoff-template.md) | UAT Sign-off |
 | [handover-template.md](templates/handover-template.md) | Handover Document |
 
+### 🛠️ Tools – Công cụ theo nhóm
+| File | Nội dung |
+|------|----------|
+| [00-tools-overview.md](tools/00-tools-overview.md) | Tổng quan – công cụ theo vai trò & quy mô dự án |
+| [01-project-management-tools.md](tools/01-project-management-tools.md) | Jira, Confluence, Trello, Notion, ClickUp, MS Project |
+| [02-communication-tools.md](tools/02-communication-tools.md) | Slack, Teams, Zoom, Email templates, Loom |
+| [03-design-tools.md](tools/03-design-tools.md) | Figma, FigJam, draw.io, Miro, Balsamiq, Zeplin |
+| [04-development-tools.md](tools/04-development-tools.md) | VS Code, Git, GitHub/GitLab, Postman, Docker, Swagger, ESLint |
+| [05-testing-tools.md](tools/05-testing-tools.md) | TestRail, Cypress, Playwright, Jest, k6, OWASP ZAP, Allure |
+| [06-devops-tools.md](tools/06-devops-tools.md) | GitHub Actions, GitLab CI, Nginx, Certbot, Prometheus, Grafana, Sentry, Terraform |
+| [07-ba-analysis-tools.md](tools/07-ba-analysis-tools.md) | draw.io, Miro, Lucidchart, Balsamiq, Hotjar, Confluence templates |
+| [08-ai-productivity-tools.md](tools/08-ai-productivity-tools.md) | GitHub Copilot, ChatGPT, Claude, Cursor, Notion AI |
+
 ---
 
 ## Tổng quan vòng đời dự án
@@ -81,3 +94,4 @@ Ban Giám Đốc
 > - Muốn hiểu **một giai đoạn** cụ thể → đọc file trong `/phases/`
 > - Muốn hiểu **một vai trò** làm gì xuyên suốt dự án → đọc file trong `/roles/`
 > - Cần **mẫu tài liệu** để điền vào → dùng file trong `/templates/`
+> - Muốn biết **nên dùng công cụ gì** → đọc file trong `/tools/`, bắt đầu từ `00-tools-overview.md`
