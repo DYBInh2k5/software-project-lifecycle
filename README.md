@@ -40,6 +40,8 @@ Tài liệu này mô tả **toàn bộ quy trình** một công ty phần mềm 
 ### 📄 Templates – Mẫu tài liệu
 | File | Mẫu |
 |------|-----|
+| [project-charter-template.md](templates/project-charter-template.md) | Project Charter |
+| [meeting-minutes-template.md](templates/meeting-minutes-template.md) | Meeting Minutes |
 | [BRD-template.md](templates/BRD-template.md) | Business Requirements Document |
 | [SRS-template.md](templates/SRS-template.md) | Software Requirements Specification |
 | [test-case-template.md](templates/test-case-template.md) | Test Case |
@@ -47,6 +49,9 @@ Tài liệu này mô tả **toàn bộ quy trình** một công ty phần mềm 
 | [change-request-template.md](templates/change-request-template.md) | Change Request |
 | [uat-signoff-template.md](templates/uat-signoff-template.md) | UAT Sign-off |
 | [handover-template.md](templates/handover-template.md) | Handover Document |
+| [adr-template.md](templates/adr-template.md) | Architecture Decision Record |
+| [release-notes-template.md](templates/release-notes-template.md) | Release Notes / Changelog |
+| [incident-report-template.md](templates/incident-report-template.md) | Incident Report |
 
 ### 🛠️ Tools – Công cụ theo nhóm
 | File | Nội dung |
@@ -60,6 +65,17 @@ Tài liệu này mô tả **toàn bộ quy trình** một công ty phần mềm 
 | [06-devops-tools.md](tools/06-devops-tools.md) | GitHub Actions, GitLab CI, Nginx, Certbot, Prometheus, Grafana, Sentry, Terraform |
 | [07-ba-analysis-tools.md](tools/07-ba-analysis-tools.md) | draw.io, Miro, Lucidchart, Balsamiq, Hotjar, Confluence templates |
 | [08-ai-productivity-tools.md](tools/08-ai-productivity-tools.md) | GitHub Copilot, ChatGPT, Claude, Cursor, Notion AI |
+
+### 📘 Guides – Hướng dẫn thực hành
+| File | Nội dung |
+|------|----------|
+| [agile-ceremonies.md](guides/agile-ceremonies.md) | Kịch bản chạy Sprint Planning, Daily Standup, Demo, Retrospective, Refinement |
+| [decision-authority-matrix.md](guides/decision-authority-matrix.md) | RACI matrix – ai quyết định gì, ngưỡng leo thang |
+| [onboarding-new-member.md](guides/onboarding-new-member.md) | Onboarding thành viên mới giữa dự án + knowledge transfer khi có người nghỉ |
+| [post-launch-hypercare.md](guides/post-launch-hypercare.md) | Quy trình hỗ trợ cao điểm sau go-live (SLA, incident handling, daily routine) |
+| [project-closure.md](guides/project-closure.md) | Đóng dự án đúng cách: final delivery, lessons learned, giải phóng team |
+| [security-review-process.md](guides/security-review-process.md) | Security checklist theo giai đoạn, OWASP Top 10, incident response |
+| [technical-debt-management.md](guides/technical-debt-management.md) | Phân loại, log, lên kế hoạch trả technical debt |
 
 ---
 
@@ -95,3 +111,4 @@ Ban Giám Đốc
 > - Muốn hiểu **một vai trò** làm gì xuyên suốt dự án → đọc file trong `/roles/`
 > - Cần **mẫu tài liệu** để điền vào → dùng file trong `/templates/`
 > - Muốn biết **nên dùng công cụ gì** → đọc file trong `/tools/`, bắt đầu từ `00-tools-overview.md`
+> - Cần hướng dẫn thực hành cụ thể (chạy meeting, xử lý incident...) → đọc file trong `/guides/`
