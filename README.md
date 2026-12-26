@@ -41,6 +41,8 @@ Tài liệu này mô tả **toàn bộ quy trình** một công ty phần mềm 
 | [DevOps.md](roles/DevOps.md) | DevOps Engineer |
 | [AI-ML-Engineer.md](roles/AI-ML-Engineer.md) | AI / ML Engineer |
 | [Technical-Writer.md](roles/Technical-Writer.md) | Technical Writer |
+| [Release-Manager.md](roles/Release-Manager.md) | Release Manager |
+| [Stakeholder-Client.md](roles/Stakeholder-Client.md) | Stakeholder / Client / End-user |
 | [Sales.md](roles/Sales.md) | Sales / Account Manager |
 | [Support.md](roles/Support.md) | Support / Maintenance Engineer |
 
@@ -83,6 +85,9 @@ Tài liệu này mô tả **toàn bộ quy trình** một công ty phần mềm 
 | [project-closure.md](guides/project-closure.md) | Đóng dự án đúng cách: final delivery, lessons learned, giải phóng team |
 | [security-review-process.md](guides/security-review-process.md) | Security checklist theo giai đoạn, OWASP Top 10, incident response |
 | [technical-debt-management.md](guides/technical-debt-management.md) | Phân loại, log, lên kế hoạch trả technical debt |
+| [git-workflow-code-review.md](guides/git-workflow-code-review.md) | Quy trình nhánh Git, Conventional Commits & Review Pull Request |
+| [estimation-and-planning.md](guides/estimation-and-planning.md) | Ước lượng công việc: Story Points, Planning Poker, Man-day |
+| [api-design-best-practices.md](guides/api-design-best-practices.md) | Quy ước REST API, HTTP Status Codes, Pagination & Error Handling |
 
 ---
 
