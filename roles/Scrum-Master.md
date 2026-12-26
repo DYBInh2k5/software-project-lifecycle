@@ -19,20 +19,34 @@
 ## Công việc chi tiết của Scrum Master
 
 ### 1. Điều phối các buổi họp Scrum (Agile Ceremonies)
-- **Daily Standup (15 phút):** Giữ buổi họp đúng giờ, đúng trọng tâm (Hôm qua làm gì? Hôm nay làm gì? Có vướng mắc gì không?), tránh biến thành buổi họp báo cáo cho sếp hoặc sa đà vào giải quyết bug tại chỗ.
-- **Sprint Planning:** Đảm bảo PO có backlog rõ ràng, team hiểu mục tiêu Sprint (Sprint Goal) và cam kết khối lượng công việc vừa sức.
-- **Sprint Review (Demo):** Mời đúng stakeholders, giúp team trình bày sản phẩm đã làm được và thu thập feedback.
-- **Sprint Retrospective (Retro):** Tạo không gian an toàn để team nhìn lại: *Điều gì làm tốt? Điều gì chưa tốt? Action item cụ thể cho Sprint sau là gì?*
+| Buổi họp | Thời lượng chuẩn (Sprint 2 tuần) | Mục tiêu & Cách SM điều phối |
+|----------|----------------------------------|------------------------------|
+| **Sprint Planning** | 2 – 4 giờ | Đảm bảo PO có backlog rõ ràng; team chốt **Sprint Goal** và cam kết khối lượng vừa sức. |
+| **Daily Standup** | Tối đa 15 phút | Giữ đúng trọng tâm 3 câu hỏi: *Hôm qua làm gì? Hôm nay làm gì? Có kẹt gì không?* Cắt khéo các cuộc tranh luận kỹ thuật dài dòng sang họp riêng sau Daily (Parking Lot). |
+| **Backlog Refinement** | 1 – 2 giờ/tuần | Giúp PO/BA làm rõ trước các Story cho Sprint tới để Planning không bị ngợp. |
+| **Sprint Review (Demo)** | 1 – 2 giờ | Mời đúng stakeholders; team demo sản phẩm chạy thật (không đọc slide) và ghi nhận feedback. |
+| **Sprint Retrospective** | 1 – 1.5 giờ | Tạo không gian an toàn (không đổ lỗi) để team nhìn lại và chốt **2–3 Action Items** cụ thể cho Sprint sau. |
 
 ### 2. Gỡ bỏ trở ngại (Impediment Removal)
-- Khi Dev bị kẹt vì thiếu tài khoản test, chờ API từ bên thứ 3, máy tính hỏng, hoặc yêu cầu từ BA chưa rõ → Scrum Master là người đứng ra thúc đẩy/liên hệ các bên liên quan để giải quyết nhanh nhất.
+- **Trở ngại nội bộ:** Dev và QA bất đồng về bug, môi trường Staging hay bị sập, thiếu tài khoản test.
+- **Trở ngại bên ngoài:** Chờ API đối tác quá lâu, phòng ban khác chậm duyệt quyền truy cập, máy tính nhân sự mới chưa được cấp.
+- SM là người chủ động đi gõ cửa các bên liên quan để giải quyết nhanh nhất, giúp Dev/QA không bị gián đoạn.
 
 ### 3. Bảo vệ team khỏi sự can thiệp bên ngoài
-- Ngăn chặn việc sếp hoặc khách hàng tự ý nhắn tin nhờ Dev làm thêm việc ngoài Sprint mà không thông qua PO.
+- Khi sếp hoặc khách hàng nhắn tin riêng nhờ Dev *"làm giúp anh cái nút này gấp lắm, 30 phút thôi"*:
+  - SM đứng ra chặn lại khéo léo, hướng dẫn họ đưa yêu cầu qua **PO** để đánh giá độ ưu tiên, tránh phá vỡ kế hoạch Sprint.
 
-### 4. Theo dõi chỉ số & Cải tiến quy trình
-- Theo dõi **Velocity** (tốc độ hoàn thành Story Points qua các Sprint), **Burndown Chart** để phát hiện sớm rủi ro trễ Sprint.
-- Huấn luyện (Coaching) team về tư duy Agile, tự tổ chức (Self-organizing).
+### 4. Theo dõi chỉ số sức khỏe team (Agile Metrics)
+- **Velocity:** Tổng Story Points hoàn thành qua từng Sprint (dùng để dự báo năng lực team, **không dùng để ép KPI**).
+- **Sprint Burndown Chart:** Theo dõi lượng việc còn lại mỗi ngày. Nếu đường thực tế đi ngang nhiều ngày → cảnh báo sớm nguy cơ trễ Sprint.
+- **Cycle Time:** Thời gian từ lúc 1 task bắt đầu làm (`In Progress`) đến lúc xong (`Done`).
+
+---
+
+## Cách phối hợp với các role khác
+- **Với PO:** Giúp PO sắp xếp backlog rõ ràng, dạy PO cách viết Story đạt chuẩn INVEST.
+- **Với Dev / QA:** Lắng nghe khó khăn, khuyến khích văn hóa tự chủ (Self-organizing) và hỗ trợ chéo nhau (ví dụ: Dev hỗ trợ QA test cuối Sprint để kịp Sprint Goal).
+- **Với PM:** Cung cấp số liệu tiến độ Sprint để PM báo cáo tổng thể với Ban Giám Đốc/Khách hàng.
 
 ---
 
@@ -43,14 +57,7 @@
 
 ---
 
-## Kỹ năng cần thiết
-- **Facilitation:** Kỹ năng điều phối cuộc họp, giữ nhịp độ và giải quyết xung đột.
-- **Coaching & Mentoring:** Đặt câu hỏi gợi mở để team tự tìm ra giải pháp thay vì áp đặt.
-- **Hiểu sâu Agile/Scrum/Kanban:** Nắm vững bản chất chứ không chỉ làm theo hình thức.
-
----
-
 ## Sai lầm thường gặp
-1. **Làm thư ký / Sai vặt:** Chỉ lo đặt phòng họp và ghi biên bản thay vì cải thiện quy trình.
-2. **Biến thành PM/Boss:** Ép tiến độ, quát mắng Dev khi không kịp deadline.
-3. **Retrospective cho có:** Họp xong ghi ra vấn đề nhưng Sprint sau không ai giải quyết.
+1. **Làm "thư ký" / "sai vặt":** Chỉ lo đặt phòng họp, mua trà sữa và ghi biên bản thay vì cải thiện quy trình làm việc.
+2. **Biến thành PM/Boss:** Ép tiến độ, quát mắng hoặc hỏi tội từng người trong Daily Standup.
+3. **Retrospective cho có:** Họp xong ghi ra cả chục vấn đề nhưng không chốt người chịu trách nhiệm, Sprint sau mọi thứ vẫn y nguyên.

@@ -102,18 +102,24 @@ Sales → Requirement Gathering → Business Analysis → Planning → Contract
 ## Các vai trò chính
 
 ```
-Ban Giám Đốc
+Stakeholder / Client / Ban Giám Đốc
   └── Sales / Account Manager
-  └── Project Manager (PM)
+  └── Product Owner (PO) / Product Manager
+  └── Project Manager (PM) & Scrum Master
         ├── Business Analyst (BA)
+        ├── UI/UX Designer
         ├── Solution Architect / Tech Lead
         │     ├── Backend Developer
         │     ├── Frontend Developer
-        │     └── Mobile Developer
-        ├── UI/UX Designer
+        │     ├── Full-stack Developer
+        │     ├── Mobile Developer
+        │     ├── DBA / Data Engineer
+        │     └── AI / ML Engineer
         ├── QA / QC Engineer
-        ├── DevOps Engineer
-        └── Support Engineer
+        ├── Security Engineer (AppSec)
+        ├── DevOps Engineer & Release Manager
+        ├── Technical Writer
+        └── Support / Maintenance Engineer
 ```
 
 ---
