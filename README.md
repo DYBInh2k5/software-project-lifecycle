@@ -25,15 +25,22 @@ Tài liệu này mô tả **toàn bộ quy trình** một công ty phần mềm 
 ### 👤 Roles – Chi tiết từng vai trò
 | File | Vai trò |
 |------|---------|
+| [PO-Product-Manager.md](roles/PO-Product-Manager.md) | Product Owner / Product Manager |
 | [PM.md](roles/PM.md) | Project Manager |
+| [Scrum-Master.md](roles/Scrum-Master.md) | Scrum Master / Agile Coach |
 | [BA.md](roles/BA.md) | Business Analyst |
 | [SA.md](roles/SA.md) | Solution Architect / Tech Lead |
+| [UI-UX-Designer.md](roles/UI-UX-Designer.md) | UI/UX Designer |
 | [Backend-Dev.md](roles/Backend-Dev.md) | Backend Developer |
 | [Frontend-Dev.md](roles/Frontend-Dev.md) | Frontend Developer |
+| [Fullstack-Dev.md](roles/Fullstack-Dev.md) | Full-stack Developer |
 | [Mobile-Dev.md](roles/Mobile-Dev.md) | Mobile Developer |
-| [UI-UX-Designer.md](roles/UI-UX-Designer.md) | UI/UX Designer |
+| [DBA-Data-Engineer.md](roles/DBA-Data-Engineer.md) | Database Administrator (DBA) & Data Engineer |
 | [QA-QC.md](roles/QA-QC.md) | QA / QC Engineer |
+| [Security-Engineer.md](roles/Security-Engineer.md) | Security Engineer (AppSec / SecOps) |
 | [DevOps.md](roles/DevOps.md) | DevOps Engineer |
+| [AI-ML-Engineer.md](roles/AI-ML-Engineer.md) | AI / ML Engineer |
+| [Technical-Writer.md](roles/Technical-Writer.md) | Technical Writer |
 | [Sales.md](roles/Sales.md) | Sales / Account Manager |
 | [Support.md](roles/Support.md) | Support / Maintenance Engineer |
 
